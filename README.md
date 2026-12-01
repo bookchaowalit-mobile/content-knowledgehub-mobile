@@ -10,8 +10,8 @@ Only the small `Core` domain module differs. Consolidation or archiving is
 pending owner decision D5 (BD-033), see
 `repository-catalog/portfolio/MOBILE-CONSOLIDATION-2026-10.md` in solo-empire.
 
-CI (`.github/workflows/build.yml`): `swift build` + `swift test` on macOS 14
-with Xcode 15.4 (Swift 5.10), fail-closed, plus the shared `security.yml`
+CI (`.github/workflows/build.yml`): `swift build` + `swift test` on macOS 15
+with Xcode 16.4 (Swift 6.1), fail-closed, plus the shared `security.yml`
 scans (gitleaks, Semgrep, OSV-Scanner, Trivy) from `platform-ci-workflows` v1.1.1.
 
 SwiftUI app for **Knowledgehub** — a personal wiki of linked notes.
@@ -53,7 +53,7 @@ swift test          # runs KnowledgehubCoreTests
 open Package.swift  # opens in Xcode 15+
 ```
 
-CI (`.github/workflows/build.yml`, macOS 14) runs `swift build` and
+CI (`.github/workflows/build.yml`, macOS 15) runs `swift build` and
 `swift test`; failures fail the workflow.
 
 ## Related
