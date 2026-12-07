@@ -15,13 +15,13 @@ concurrency:
   cancel-in-progress: true
 
 env:
-  # Swift toolchain pin: Xcode 15.4 ships Swift 5.10 (matches swift-tools-version in Package.swift).
-  XCODE_VERSION: "15.4"
+  # Swift toolchain pin: Xcode 16.4 (Swift 6.1) on macos-15; Package.swift stays swift-tools-version 5.10 (Swift 5 language mode). macos-14 runners are retired.
+  XCODE_VERSION: "16.4"
 
 jobs:
   build:
     name: Build & Test (SwiftPM, fail-closed)
-    runs-on: macos-14
+    runs-on: macos-15
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
